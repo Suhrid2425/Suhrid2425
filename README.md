@@ -1,19 +1,19 @@
-![hero](./assets/hero.svg?v=1)
+![Hero](./hero.svg)
 
-![about-life](./assets/about-life.svg?v=1)
+![About Me](./about-life.svg)
 
-![stack](./assets/stack.svg?v=1)
+![Technology Stack](./stack.svg)
 
-![id-dashboard](./assets/id-dashboard.svg?v=1)
+![Developer ID](./id-dashboard.svg)
 
-## Featured projects
+## Featured Projects
 
 | Project | Focus |
 |---|---|
 | [FresherGo](https://freshergo.in) | Career resources and opportunities |
-| [NexusAI](https://github.com/Suhrid2425/NexusAI) | AI project |
-| Plant disease research | Lightweight CNN fusion and robustness (ongoing) |
+| [NexusAI](https://github.com/Suhrid2425/NexusAI) | Artificial Intelligence |
+| Plant Disease Research | Lightweight CNN fusion and robustness |
 
-![Connect](./assets/connect.svg?v=1)
+![Connect](./connect.svg)
 
 [GitHub](https://github.com/Suhrid2425) · [FresherGo](https://freshergo.in)
