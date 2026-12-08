@@ -1,16 +1,19 @@
-## Hi there 👋
+![hero](./assets/hero.svg?v=1)
 
-<!--
-**Suhrid2425/Suhrid2425** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![about-life](./assets/about-life.svg?v=1)
 
-Here are some ideas to get you started:
+![stack](./assets/stack.svg?v=1)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![id-dashboard](./assets/id-dashboard.svg?v=1)
+
+## Featured projects
+
+| Project | Focus |
+|---|---|
+| [FresherGo](https://freshergo.in) | Career resources and opportunities |
+| [NexusAI](https://github.com/Suhrid2425/NexusAI) | AI project |
+| Plant disease research | Lightweight CNN fusion and robustness (ongoing) |
+
+![Connect](./assets/connect.svg?v=1)
+
+[GitHub](https://github.com/Suhrid2425) · [FresherGo](https://freshergo.in)
